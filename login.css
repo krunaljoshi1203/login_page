@@ -1,0 +1,90 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f2f2f2;
+    background-color: rgb(24, 24, 24);
+    background-image: url("https://www.pexels.com/video/changes-in-form-and-appearance-of-a-submerged-material-3163534");
+}
+.login_box{
+    width: 350px;
+    padding: 40px;
+    position: relative;
+    background: #fff;
+    border-radius: 10px;
+    border: white 1px solid;
+    backdrop-filter: blur(10px);  
+    background: none;
+    color: white;
+}
+.hading{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+}
+
+form div{
+    margin-bottom: 40px;
+}
+
+.bg_video{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height:100%;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.bg_video video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover; 
+    filter: brightness(0.6);
+}
+
+input{
+    width: 100%;
+    background:transparent;
+    border: none;
+    border-bottom: 2px solid white;
+    padding: 15px;
+    font-size: 16px;
+    color: white;
+}
+
+input:focus{
+    outline: none;
+    border-bottom: 2px solid rgb(219, 13, 219);
+}
+
+button{
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    background: transparent;
+    color: white;
+    font-size: 20px;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+button:hover{
+    color:rgb(219, 13, 219) ;
+    border: 2px solid rgb(219, 13, 219);
+}
+
+
+
